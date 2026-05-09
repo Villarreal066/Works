@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+
+        <title>HyCloud Hosting | 404</title>
+        <meta name="description" content="HyCloud Hosting.">
+
+        <link href="../css/bootstrap.min.css" rel="stylesheet">
+        <link href="../css/styles.css" rel="stylesheet">
+        <link href="../css/errorpage_styles.css?v=3" rel="stylesheet">
+
+        <link rel="stylesheet" href="/css/loader.css">
+        <script src="/js/loader.js?v=1" defer></script>
+    </head>
+    <body>
+        
+        <div id="navbar-container"></div>
+
+        <div class="error-404-wrapper">
+            <div class="error-404-content">
+                <h1 class="error-code">404</h1>
+                <h2 data-i18n="404.title" class="error-title">404.title</h2>
+                <p data-i18n="404.description" class="error-description">404.description</p>
+
+                <div class="error-buttons">
+                    <a data-i18n="404.button.A" href="/" class="btn btn-primary error-btn-primary">404.button.A</a>
+                    <a data-i18n="404.button.B" href="javascript:history.back()" class="btn btn-outline-light error-btn-secondary">404.button.B</a>
+                </div>
+            </div>
+        </div>
+        
+        <div id="footer-container"></div>
+        
+        <script src="../js/jquery.min.js"></script>
+        <script src="../js/bootstrap.min.js"></script>
+        <script src="../js/scripts.js?v=1"></script>
+        <script src="/js/i18n.js"></script>
+        <script>
+            function changeLanguage(lang) {
+                currentLang = lang;
+
+                loadTranslations(lang);
+                updateHtmlLang(lang);
+            }
+
+            function updateHtmlLang(lang) {
+                document.documentElement.setAttribute("lang", lang);
+            }
+
+            document.addEventListener("DOMContentLoaded", () => {
+                changeLanguage(currentLang);
+            });
+        </script>
+    </body>
+</html>

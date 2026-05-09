@@ -1,0 +1,227 @@
+{
+  "404.title": "PÁGINA NO ENCONTRADA",
+  "404.description": "La página que intentas acceder no existe o fue movida a otra ubicación. Puede que el enlace esté roto o que la ruta haya cambiado.",
+  "404.button.A": "Ir al Inicio",
+  "404.button.B": "Volver Atrás",
+
+  "terms.title": "Términos y Condiciones",
+  "terms.lastupdate": "Última actualización: 1 de Febrero de 2026",
+
+  "terms.t1": "1. Informacion General",
+  "terms.p1": "Estos terminos y Condiciones rigen el uso de los servicios ofrecidos por HyCloud Hosting. Al utilizar nuestros servicios, el cliente acepta cumplir con estos términos en su totalidad.",
+
+  "terms.t2": "2. Descripción del servicio",
+  "terms.p2": "HyCloud Hosting ofrece servicios los siguientes servicios:",
+  "terms.p2.li1": "Alojamiento de servidores para Juegos.",
+  "terms.p2.li2": "Servicios digitales relacionados.",
+  "terms.p2.b": "Los servicios se prestan digitalmente y no incluyen bienes fisicos.",
+
+  "terms.t3": "3. Activación del servicio",
+  "terms.p3.li1": "El servicio se activara una vez confirmado el pago.",
+  "terms.p3.li2": "El tiempo de entrega puede ser manual o automatico, con un plazo estimado de hasta 24 horas.",
+  "terms.p3.li3": "Nos reservamos el derecho de solicitar informacion adicional para validar el pago.",
+
+  "terms.t4": "4. Uso Aceptable",
+  "terms.p4": "El cliente se compromete a utilizar los servicios de manera legal y ética, absteniendose de actividades que puedan perjudicar a terceros o a HyCloud Hosting.",
+  "terms.p4.b": "El cliente no debe utilizar los servicios para:",
+  "terms.p4.c": "El incumplimiento de estas normas puede resultar en la suspensión o cancelación del servicio sin previo aviso, sin reembolso.",
+  "terms.p4.li1": "Utilizar el servicio para actividades ilegales.",
+  "terms.p4.li2": "Alojamiento de malware, phishing o contenido malicioso.",
+  "terms.p4.li3": "Utilizar el servicio para afectar a terceros o a nuestra infraestructura.",
+
+  "terms.t5": "5. Pagos y reembolsos",
+  "terms.p5": "Los pagos se realizan a traves de los metodos disponibles en nuestra plataforma. Todos los pagos son no reembolsables, salvo excepciones especificas detalladas en nuestra politica de reembolsos.",
+  "terms.p5.li1": "Todos los pagos se realizan por adelantado.",
+  "terms.p5.li2": "Debido a la naturaleza digital del servicio, NO se ofrecen reembolsos, excepto en el caso de un error verificable por parte de HyCloud Hosting",
+  "terms.p5.li3": "Se denunciarán cargos fraudulentos.",
+
+  "terms.t6": "6. Suspensión y Terminación",
+  "terms.p6": "Nos reservamos el derecho de suspender o cancelar los servicios sin previo aviso si se detecta lo siguiente:",
+  "terms.p6.li1": "Incumplimiento de estos términos.",
+  "terms.p6.li2": "Falta de pago.",
+  "terms.p6.li3": "Uso abusivo de recursos.",
+
+  "terms.t7": "7. Limitaciones de responsabilidad",
+  "terms.p7": "HyCloud Hosting no sera responsable por:",
+  "terms.p7.li1": "Perdida de datos.",
+  "terms.p7.li2": "Caidas provocadas por terceros.",
+  "terms.p7.li3": "Errores resultantes de modificaciones realizadas por el cliente.",
+
+  "terms.t8": "8. Cambios en los Términos",
+  "terms.p8": "Podemos modificar estos terminos en cualquier momento.",
+  "terms.p8.b": "El uso continuado de nuestros servicios despues de cualquier cambio constituye la aceptacion de los nuevos terminos.",
+  "terms.p8.c": "Se comunicara cambios en estos terminos antes de su implementacion.",
+
+  "terms.t9": "9. Contacto",
+  "terms.p9": "Para preguntas o inquietudes sobre estos terminos, por favor contactenos a traves de nuestro soporte en linea.",
+  "terms.p9.li1": "Correo Electronico: support@hycloudhosting.com",
+  "terms.p9.li2": "Centro de Soporte: https://clients.hycloudhosting.com/tickets",
+  "terms.p9.li3": "Discord: https://discord.hycloudhosting.com",
+  
+  "terms.t10": "10. Capacidad legal para contratar",
+  "terms.p10": "Al registrarse y utilizar los servicios de HyCloud Hosting, el usuario declara que cuenta con la capacidad legal necesaria para celebrar contratos vinculantes conforme a la legislación aplicable.",
+  "terms.p10.b": "El uso de nuestros servicios está permitido únicamente a personas mayores de 18 años. En caso de que el usuario sea menor de edad, deberá contar con la autorización expresa de su padre, madre o tutor legal, quien asumirá la total responsabilidad por las acciones realizadas en la cuenta, incluyendo la contratación de servicios, pagos y cumplimiento de estos términos.",
+  "terms.p10.c": "Nos reservamos el derecho de solicitar verificación de edad o autorización en cualquier momento si lo consideramos necesario.",
+
+  "privacy.title": "Política del Privacidad",
+  "privacy.lastupdate": "Última actualización: 1 de Febrero de 2026",
+
+  "privacy.t1": "1. Introducción",
+  "privacy.p1": "En HyCloud Hosting, valoramos su privacidad y nos comprometemos a proteger su información personal. Esta política de privacidad describe cómo recopilamos, usamos y protegemos su información cuando utiliza nuestros servicios.",
+
+  "privacy.t2": "2. Información que recopilamos",
+  "privacy.p2": "Podemos recopilar los siguientes tipos de información:",
+  "privacy.p2.li1": "Información de contacto, nombre, dirección de correo electrónico y número de teléfono.",
+  "privacy.p2.li2": "Datos técnicos, como dirección IP, tipo de navegador y datos de uso del sitio web.",
+  "privacy.p2.li3": "Información de pago. (Gestionada por terceros)",
+
+  "privacy.t3": "3. Uso de la información",
+  "privacy.p3": "Utilizamos la información recopilada para:",
+  "privacy.p3.li1": "Proporcionar y gestionar nuestros servicios.",
+  "privacy.p3.li2": "Procesar pagos y facturación.",
+  "privacy.p3.li3": "Mejorar nuestros servicios y la experiencia del usuario.",
+  "privacy.p3.li4": "Comunicarnos con usted sobre actualizaciones, ofertas y noticias relevantes.",
+
+  "privacy.t4": "4. Protección de datos",
+  "privacy.p4": "HyCloud Hosting implementa medidas de seguridad técnicas y organizativas para proteger su información contra acceso no autorizado, alteración, divulgación o destrucción. No venderemos ni compartiremos su información personal con terceros, excepto cuando este legalmente obligado a hacerlo.",
+
+  "privacy.t5": "5. Cookies",
+  "privacy.p5": "Utilizamos cookies para mejorar su experiencia en nuestro sitio web. Puede configurar su navegador para rechazar cookies, pero esto puede afectar la funcionalidad del sitio.",
+
+  "privacy.t6": "6. Derechos del usuario",
+  "privacy.p6": "El usuario puede solicitar:",
+  "privacy.p6.li1": "Acceso a sus datos personales.",
+  "privacy.p6.li2": "Corrección de datos inexactos.",
+  "privacy.p6.li3": "Eliminación de sus datos personales.",
+  "privacy.p6.b": "Contactando con nuestro equipo de soporte.",
+
+  "refund.title": "Política de Reembolso",
+  "refund.lastupdate": "Última actualización: 1 de Febrero de 2026",
+
+  "refund.t1": "1. Introducción",
+  "refund.p1": "En HyCloud Hosting, nos esforzamos por ofrecer servicios de alta calidad. Sin embargo, entendemos que pueden surgir situaciones en las que un cliente pueda solicitar un reembolso. Esta política de reembolso describe las condiciones bajo las cuales se pueden otorgar reembolsos.",
+
+  "refund.t2": "2. Política de Reembolso",
+  "refund.p2": "Nuestros servicios no cuentan con una garantía de reembolso a menos que se indique lo contrario en la descripción del servicio. O en los siguientes casos:",
+  "refund.p2.li1": "Error en la facturación o cobro duplicado.",
+  "refund.p2.li2": "Fallo en la activación del servicio por nuestra parte.",
+  "refund.p2.li3": "No prestación del servicio según lo acordado.",
+  "refund.p2.li4": "Otros casos excepcionales evaluados individualmente por nuestro equipo tecnico.",
+
+  "refund.t3": "3. Exclusiones",
+  "refund.p3": "No se otorgarán reembolsos en los siguientes casos:",
+  "refund.p3.li1": "Servicios utilizados o consumidos.",
+  "refund.p3.li2": "Decisión del cliente de no continuar con el servicio.",
+  "refund.p3.li3": "Problemas técnicos causados por el cliente o terceros.",
+  "refund.p3.li4": "Incumplimiento de los términos y condiciones del servicio.",
+
+  "refund.t4": "4. Proceso de Solicitud de Reembolso",
+  "refund.p4": "Para solicitar un reembolso, el cliente debera ponerse en contacto con nuestro equipo de soporte a traves de los canales oficiales. La solicitud debe incluir detalles del motivo del reembolso y cualquier evidencia relevante. Si se aprueba la solicitud, el reembolso se procesará utilizando el mismo método de pago utilizado en la compra inicial. En caso de que el reembolso no sea aprobado, se proporcionara una explicación detallada al cliente.",
+
+  "nav.game_servers": "Game Servers",
+  "nav.other_services": "Otros Servicios",
+
+  "nav.minecraft": "Minecraft",
+  "nav.bots": "Bots",
+  "nav.hytale": "Hytale",
+
+  "nav.client_area": "Área del Cliente",
+  "nav.language": "Idioma",
+
+  "hero.badge": "Hosting Cloud de Alto Rendimiento",
+  "hero.description": "Despliega servidores potentes para Minecraft, bots de Discord, VPS y más — optimizados para velocidad, estabilidad y rendimiento.",
+  "hero.cta.start": "Comenzar",
+  "hero.cta.more": "Saber más",
+
+  "trust.title": "Confiado por clientes reales",
+  "trust.subtitle": "Basado en +120 reseñas verificadas",
+  "trust.cta": "Ver reseñas →",
+
+  "features.title.main": "Todo lo que necesitas",
+  "features.title.badge": "para crecer sin límites",
+
+  "features.speed.title": "1Gbps de Velocidad",
+  "features.speed.desc": "Infraestructura optimizada para ofrecer hasta 1Gb/s estables sin interrupciones.",
+
+  "features.performance.title": "Alto Rendimiento",
+  "features.performance.desc": "Hardware optimizado para baja latencia y máximo rendimiento constante.",
+
+  "features.security.title": "Seguridad",
+  "features.security.desc": "Protección avanzada y monitoreo continuo para mantener tus servicios online.",
+
+  "features.support.title": "Soporte 24/7",
+  "features.support.desc": "Equipo disponible cuando lo necesites, sin esperas innecesarias.",
+
+  "features.scalability.title": "Escalabilidad",
+  "features.scalability.desc": "Amplía tu plan fácilmente conforme tu proyecto crece.",
+
+  "features.uptime.title": "99.9% Uptime",
+  "features.uptime.desc": "Alta disponibilidad garantizada para una experiencia sin caídas.",
+
+  "services.badge": "CATÁLOGO DISPONIBLE",
+  "services.title": "Elija 3 opciones de hosting",
+  "services.subtitle": "diferentes",
+  "services.desc": "Elige entre nuestros servicios de hosting el que mejor se adapte a sus necesidades.",
+
+  "services.minecraft.title": "Hosting para Minecraft",
+  "services.minecraft.desc": "Servidores de alto rendimiento optimizados para una experiencia fluida, estable y sin lag en Minecraft.",
+
+  "services.hytale.title": "Hosting para Hytale",
+  "services.hytale.desc": "Prepárate para Hytale con servidores optimizados desde el primer día, diseñados para máximo rendimiento y estabilidad.",
+
+  "services.discord.title": "Hosting para Bots",
+  "services.discord.desc": "Hosting potente y estable para bots de Discord, con baja latencia y alta disponibilidad.",
+  "services.cta": "Ver planes →",
+
+  "footer.links.quick": "Enlaces rápidos",
+  "footer.links.company": "Compañía",
+
+  "footer.link.discord": "Discord",
+  "footer.link.client": "Area del Cliente",
+  "footer.link.panel": "Panel de Servidores",
+  "footer.link.status": "Estado del Servicio",
+
+  "footer.link.terms": "Términos y Condiciones",
+  "footer.link.privacy": "Política de Privacidad",
+  "footer.link.refund": "Política de Reembolso",
+
+  "footer.copyright": "© 2025 - 2026 HyCloud Hosting · Todos los derechos reservados.",
+
+  "gs.minecraft.hero-desc": "Servidores optimizados para Minecraft Java y Bedrock con activación inmediata y alto rendimiento.",
+  "gs.hytale.hero-desc": "Servidores Hytale de alto rendimiento, optimizados para mods, mundos grandes y comunidades activas. Disfruta de estabilidad, potencia y soporte 24/7.",
+  "oth.bots.hero-desc": "Infraestructura optimizada para bots de Discord en Node.js, Python y Java. Uptime alto, baja latencia y escalabilidad instantánea.",
+
+  "gs.minecraft.soon.p.advanced": "Planes avanzados para comunidades exigentes.",
+  "gs.minecraft.soon.p.premium": "Infraestructura de máximo nivel y recursos dedicados.",
+
+  "gs.hytale.soon.p.standard": "Planes eficientes para proyectos pequeños o medianos.",
+  "gs.hytale.soon.p.advanced": "Planes avanzados para comunidades exigentes.",
+  "gs.hytale.soon.p.premium": "Infraestructura de máximo nivel y recursos dedicados.",
+
+  "oth.bots.soon.p.advanced": "Planes avanzados para comunidades exigentes.",
+  "oth.bots.soon.p.premium": "Infraestructura de máximo nivel y recursos dedicados.",
+
+  "gs.feature1": "Soporte 24/7",
+  "gs.feature2": "Protección DDoS",
+  "gs.feature3": "99.9% Uptime",
+
+  "gs.gamaenabled": "Disponible",
+  "gs.gamadisabled": "Próximamente",
+  "oth.gamaenabled": "Disponible",
+  "oth.gamadisabled": "Próximamente",
+
+  "gs.month": "/ mes",
+  "gs.memory": "Memoria",
+  "gs.storage": "Almacenamiento",
+  "oth.month": "/ mes",
+  "oth.memory": "Memoria",
+  "oth.storage": "Almacenamiento",
+  "oth.compatibility": "Compatibilidad",
+
+  "gs.soon.span.soon": "Próximamente",
+
+  "gs.btn.selectplan": "Elegir plan",
+  "gs.btn.contact": "Contactarse",
+  "oth.btn.selectplan": "Elegir plan",
+  "oth.btn.contact": "Contactarse"
+}

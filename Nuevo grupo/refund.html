@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+
+        <title>HyCloud Hosting | Refund Policy</title>
+        <meta name="description" content="HyCloud Hosting Refund Policy.">
+
+        <link href="../css/bootstrap.min.css" rel="stylesheet">
+        <link href="../css/styles.css" rel="stylesheet">
+        <link href="../css/legal_styles.css" rel="stylesheet">
+
+        <link rel="stylesheet" href="/css/loader.css">
+        <script src="/js/loader.js?v=1" defer></script>
+    </head>
+    <body>
+        
+        <div id="navbar-container"></div>
+
+    <section class="hc-legal-hero">
+        <div class="hc-container">
+            <h1 data-i18n="refund.title">refund.title</h1>
+            <p data-i18n="refund.lastupdate">refund.lastupdate</p>
+        </div>
+    </section>
+
+  <section class="hc-legal-content">
+    <div class="hc-container">
+
+      <div class="hc-legal-doc">
+
+        <section class="hc-legal-section">
+            <h2 data-i18n="refund.t1">refund.t1</h2>
+            <p data-i18n="refund.p1">refund.p1</p>
+        </section>
+
+        <section class="hc-legal-section">
+            <h2 data-i18n="refund.t2">refund.t2</h2>
+            <p data-i18n="refund.p2">refund.p2</p>
+            <ul>
+                <li data-i18n="refund.p2.li1">refund.p2.li1</li>
+                <li data-i18n="refund.p2.li2">refund.p2.li2</li>
+                <li data-i18n="refund.p2.li3">refund.p2.li3</li>
+                <li data-i18n="refund.p2.li4">refund.p2.li4</li>
+            </ul>
+        </section>
+
+        <section class="hc-legal-section">
+            <h2 data-i18n="refund.t3">refund.t3</h2>
+            <p data-i18n="refund.p3">refund.p3</p>
+            <ul>
+                <li data-i18n="refund.p3.li1">refund.p3.li1</li>
+                <li data-i18n="refund.p3.li2">refund.p3.li2</li>
+                <li data-i18n="refund.p3.li3">refund.p3.li3</li>
+                <li data-i18n="refund.p3.li4">refund.p3.li4</li>
+            </ul>
+        </section>
+
+        <section class="hc-legal-section">
+            <h2 data-i18n="refund.t4">refund.t4</h2>
+            <p data-i18n="refund.p4">refund.p4</p>
+        </section>
+
+    </div>
+  </section>
+        
+        <div id="footer-container"></div>
+        
+        <script src="../js/jquery.min.js"></script>
+        <script src="../js/bootstrap.min.js"></script>
+        <script src="../js/scripts.js?v=1"></script>
+        <script src="/js/i18n.js"></script>
+        <script>
+            function changeLanguage(lang) {
+                currentLang = lang;
+
+                loadTranslations(lang);
+                updateHtmlLang(lang);
+            }
+
+            function updateHtmlLang(lang) {
+                document.documentElement.setAttribute("lang", lang);
+            }
+
+            document.addEventListener("DOMContentLoaded", () => {
+                changeLanguage(currentLang);
+            });
+        </script>
+    </body>
+</html>
